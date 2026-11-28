@@ -1,0 +1,1659 @@
+{
+ "0.01": {
+  "d": 3.645,
+  "sr": 44100,
+  "take": "c0-onyx",
+  "text": "Three thousand years I have waited in the dark for a champion.",
+  "who": "ONYX"
+ },
+ "0.02": {
+  "d": 4.35,
+  "sr": 44100,
+  "take": "c0-onyx",
+  "text": "Someone strong. Fearless. Graceful.",
+  "who": "ONYX"
+ },
+ "0.03": {
+  "d": 2.97,
+  "sr": 44100,
+  "take": "c1-pip",
+  "text": "Six out of ten. You screamed again.",
+  "who": "PIP"
+ },
+ "0.04": {
+  "d": 1.25,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "It's a style.",
+  "who": "MANNY"
+ },
+ "1.01": {
+  "d": 0.99,
+  "sr": 44100,
+  "take": "c1-nana",
+  "text": "Hold still.",
+  "who": "NANA BO"
+ },
+ "1.02": {
+  "d": 1.13,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "I am still.",
+  "who": "MANNY"
+ },
+ "1.03": {
+  "d": 1.02,
+  "sr": 44100,
+  "take": "c1-nana",
+  "text": "Tell your tail.",
+  "who": "NANA BO"
+ },
+ "1.04": {
+  "d": 3.535,
+  "sr": 44100,
+  "take": "c1-nana",
+  "text": "There. Your grandfather wore this for his Leap.",
+  "who": "NANA BO"
+ },
+ "1.05": {
+  "d": 0.795,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "Did he make it?",
+  "who": "MANNY"
+ },
+ "1.06": {
+  "d": 3.32,
+  "sr": 44100,
+  "take": "c1-nana",
+  "text": "Third try. He screamed, too.",
+  "who": "NANA BO"
+ },
+ "1.07": {
+  "d": 5.84,
+  "sr": 44100,
+  "take": "c1-pip",
+  "text": "It's easy. You jump the Gap, you get your arm wraps, you're a grown-up.",
+  "who": "PIP"
+ },
+ "1.08": {
+  "d": 1.09,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "You've never jumped it.",
+  "who": "MANNY"
+ },
+ "1.09": {
+  "d": 2.395,
+  "sr": 44100,
+  "take": "c1-pip",
+  "text": "I'm little. I'm saving it.",
+  "who": "PIP"
+ },
+ "1.10": {
+  "d": 4.645,
+  "sr": 24000,
+  "take": "c1-brak",
+  "text": "Watch closely, little ones. I only do this once a day.",
+  "who": "BRAK"
+ },
+ "1.11": {
+  "d": 4.09,
+  "sr": 24000,
+  "take": "c1-brak",
+  "text": "Your turn, Manny. Do try to land on your feet this time.",
+  "who": "BRAK"
+ },
+ "1.12": {
+  "d": 1.68,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "Don't look down. Don't look down. Don't look down.",
+  "who": "MANNY"
+ },
+ "1.13": {
+  "d": 1.205,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "I looked down.",
+  "who": "MANNY"
+ },
+ "1.14": {
+  "d": 4.49,
+  "sr": 24000,
+  "take": "c1-brak",
+  "text": "Flat as a pancake! That's your name now. Pancake!",
+  "who": "BRAK"
+ },
+ "1.15": {
+  "d": 2.61,
+  "sr": 44100,
+  "take": "c1-pip",
+  "text": "Three out of ten. Good swing, though.",
+  "who": "PIP"
+ },
+ "1.16": {
+  "d": 2.79,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "Pancake. That's going to stick, isn't it.",
+  "who": "MANNY"
+ },
+ "1.17": {
+  "d": 3.64,
+  "sr": 44100,
+  "take": "c1-nana",
+  "text": "They called your grandfather Thud. For years.",
+  "who": "NANA BO"
+ },
+ "1.18": {
+  "d": 1.055,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "What did he do?",
+  "who": "MANNY"
+ },
+ "1.19": {
+  "d": 5.305,
+  "sr": 44100,
+  "take": "c1-nana",
+  "text": "He got back up. Everyone's good at falling, Manny. The trick is what you do after.",
+  "who": "NANA BO"
+ },
+ "1.20": {
+  "d": 1.875,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "That star's brighter than last night.",
+  "who": "MANNY"
+ },
+ "1.21": {
+  "d": 6.215,
+  "sr": 44100,
+  "take": "c1-nana",
+  "text": "It hangs over the Ring. The old stones, out past the dunes. Nobody goes there.",
+  "who": "NANA BO"
+ },
+ "1.22": {
+  "d": 0.73,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "Why not?",
+  "who": "MANNY"
+ },
+ "1.23": {
+  "d": 8.325,
+  "sr": 44100,
+  "take": "c1-nana",
+  "text": "They say a ghost panther guards it. Pity. That's where the sun-figs grow. Sweet as honey, and they glow in the dark.",
+  "who": "NANA BO"
+ },
+ "1.24": {
+  "d": 7.09,
+  "sr": 24000,
+  "take": "c1-brak",
+  "text": "Pancake! Tell you what. Bring me a sun-fig from the Ring, and I'll carry you over the Gap myself.",
+  "who": "BRAK"
+ },
+ "1.25": {
+  "d": 1.415,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "Nobody goes to the Ring.",
+  "who": "MANNY"
+ },
+ "1.26": {
+  "d": 0.915,
+  "sr": 24000,
+  "take": "c1-brak",
+  "text": "Exactly.",
+  "who": "BRAK"
+ },
+ "1.27": {
+  "d": 1.755,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "Pip. Get out of the bag.",
+  "who": "MANNY"
+ },
+ "1.28": {
+  "d": 2.115,
+  "sr": 44100,
+  "take": "c1-pip",
+  "text": "No. You'd get lost.",
+  "who": "PIP"
+ },
+ "1.29": {
+  "d": 1.35,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "I would not get lost.",
+  "who": "MANNY"
+ },
+ "1.30": {
+  "d": 1.675,
+  "sr": 44100,
+  "take": "c1-pip",
+  "text": "You got lost in our tree.",
+  "who": "PIP"
+ },
+ "1.31": {
+  "d": 1.16,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "It's a big tree.",
+  "who": "MANNY"
+ },
+ "2.01": {
+  "d": 2.15,
+  "sr": 44100,
+  "take": "c2-pip",
+  "text": "What if the ghost panther's real?",
+  "who": "PIP"
+ },
+ "2.02": {
+  "d": 1.695,
+  "sr": 24000,
+  "take": "c2-manny-a",
+  "text": "It's not real.",
+  "who": "MANNY"
+ },
+ "2.03": {
+  "d": 1.245,
+  "sr": 44100,
+  "take": "c2-pip",
+  "text": "What if it's nice?",
+  "who": "PIP"
+ },
+ "2.04": {
+  "d": 0.635,
+  "sr": 24000,
+  "take": "c2-manny-a",
+  "text": "Pip.",
+  "who": "MANNY"
+ },
+ "2.05": {
+  "d": 1.205,
+  "sr": 44100,
+  "take": "c2-pip",
+  "text": "What if it's hungry?",
+  "who": "PIP"
+ },
+ "2.06": {
+  "d": 4.955,
+  "sr": 24000,
+  "take": "c2-manny-a",
+  "text": "There is no ghost panther. It's a story to keep little ones in bed.",
+  "who": "MANNY"
+ },
+ "2.07": {
+  "d": 1.375,
+  "sr": 44100,
+  "take": "c2-pip",
+  "text": "It's not working.",
+  "who": "PIP"
+ },
+ "2.08": {
+  "d": 3.74,
+  "sr": 44100,
+  "take": "c2-pip",
+  "text": "There. On top. It's glowing.",
+  "who": "PIP"
+ },
+ "2.09": {
+  "d": 3.52,
+  "sr": 24000,
+  "take": "c2-manny-a",
+  "text": "Right. Up, fig, down, home.",
+  "who": "MANNY"
+ },
+ "2.10": {
+  "d": 1.105,
+  "sr": 44100,
+  "take": "c2-pip",
+  "text": "Don't fall.",
+  "who": "PIP"
+ },
+ "2.11": {
+  "d": 0.799,
+  "sr": 24000,
+  "take": "c2-manny-a",
+  "text": "I'm not going to fall.",
+  "who": "MANNY"
+ },
+ "2.12": {
+  "d": 2.765,
+  "sr": 44100,
+  "take": "c2-pip",
+  "text": "Manny? Are you alive?",
+  "who": "PIP"
+ },
+ "2.13": {
+  "d": 0.775,
+  "sr": 24000,
+  "take": "c2-manny-a",
+  "text": "Mostly.",
+  "who": "MANNY"
+ },
+ "2.14": {
+  "d": 1.48,
+  "sr": 44100,
+  "take": "c2-pip",
+  "text": "Four out of ten.",
+  "who": "PIP"
+ },
+ "2.15": {
+  "d": 2.525,
+  "sr": 24000,
+  "take": "c2-manny-b",
+  "text": "Hello? Nice kitty.",
+  "who": "MANNY"
+ },
+ "2.16": {
+  "d": 1.74,
+  "sr": 24000,
+  "take": "c2-manny-b",
+  "text": "Finders keepers.",
+  "who": "MANNY"
+ },
+ "2.17": {
+  "d": 4.28,
+  "sr": 44100,
+  "take": "c2-onyx",
+  "text": "At last. Step into the light, champion, and let me look at you.",
+  "who": "ONYX"
+ },
+ "2.18": {
+  "d": 4.145,
+  "sr": 44100,
+  "take": "c2-onyx",
+  "text": "Oh no. No. Put that back.",
+  "who": "ONYX"
+ },
+ "2.19": {
+  "d": 1.13,
+  "sr": 24000,
+  "take": "c2-manny-b",
+  "text": "Who said that?",
+  "who": "MANNY"
+ },
+ "2.20": {
+  "d": 5.52,
+  "sr": 24000,
+  "take": "c2-manny-b",
+  "text": "My hands! My tail! Why is there so much tail?",
+  "who": "MANNY"
+ },
+ "2.21": {
+  "d": 2.69,
+  "sr": 44100,
+  "take": "c2-onyx",
+  "text": "Three. Thousand. Years.",
+  "who": "ONYX"
+ },
+ "2.22": {
+  "d": 1.405,
+  "sr": 24000,
+  "take": "c2-manny-b",
+  "text": "I'm stuck to the wall.",
+  "who": "MANNY"
+ },
+ "2.23": {
+  "d": 5.145,
+  "sr": 44100,
+  "take": "c2-onyx",
+  "text": "Those are claws. They are sharp. Do try to keep up.",
+  "who": "ONYX"
+ },
+ "2.24": {
+  "d": 6.415,
+  "sr": 44100,
+  "take": "c2-onyx",
+  "text": "Listen, small one. Long ago, all of this was jungle. Green from the mountains to the sea.",
+  "who": "ONYX"
+ },
+ "2.25": {
+  "d": 4.425,
+  "sr": 44100,
+  "take": "c2-onyx",
+  "text": "At its heart lay the Sunstone. A piece of the sun itself.",
+  "who": "ONYX"
+ },
+ "2.26": {
+  "d": 7.48,
+  "sr": 44100,
+  "take": "c2-onyx",
+  "text": "Two guardians kept it safe. The Panther, strong and patient and wise. And the Monkey.",
+  "who": "ONYX"
+ },
+ "2.27": {
+  "d": 7.465,
+  "sr": 44100,
+  "take": "c2-onyx",
+  "text": "The Monkey was quick and clever and never, ever listened. The Panther did all the work.",
+  "who": "ONYX"
+ },
+ "2.28": {
+  "d": 4.46,
+  "sr": 44100,
+  "take": "c2-onyx",
+  "text": "Then horned giants fell from a violet star. They collect suns.",
+  "who": "ONYX"
+ },
+ "2.29": {
+  "d": 3.91,
+  "sr": 44100,
+  "take": "c2-onyx",
+  "text": "We stopped them. But the jungle burned, and the Monkey was lost.",
+  "who": "ONYX"
+ },
+ "2.30": {
+  "d": 4.545,
+  "sr": 44100,
+  "take": "c2-onyx",
+  "text": "So I put my spirit into that band, to wait for the next champion.",
+  "who": "ONYX"
+ },
+ "2.31": {
+  "d": 1.095,
+  "sr": 24000,
+  "take": "c2-manny-b",
+  "text": "And that's me?",
+  "who": "MANNY"
+ },
+ "2.32": {
+  "d": 2.025,
+  "sr": 44100,
+  "take": "c2-onyx",
+  "text": "You are not what I pictured.",
+  "who": "ONYX"
+ },
+ "2.33": {
+  "d": 2.875,
+  "sr": 24000,
+  "take": "c2-manny-b",
+  "text": "Lovely story. I'm taking this off now.",
+  "who": "MANNY"
+ },
+ "2.34": {
+  "d": 5.685,
+  "sr": 44100,
+  "take": "c2-onyx",
+  "text": "It does not come off. And that star is coming back. You and I have work to do.",
+  "who": "ONYX"
+ },
+ "2.35": {
+  "d": 2.385,
+  "sr": 44100,
+  "take": "c2-pip",
+  "text": "Manny? Why are you burnt?",
+  "who": "PIP"
+ },
+ "2.36": {
+  "d": 5.34,
+  "sr": 24000,
+  "take": "c2-manny-b",
+  "text": "I'm not burnt. I'm a panther. A bit. It's complicated.",
+  "who": "MANNY"
+ },
+ "2.37": {
+  "d": 2.885,
+  "sr": 44100,
+  "take": "c2-pip",
+  "text": "Manny. Panther. Manther!",
+  "who": "PIP"
+ },
+ "2.38": {
+  "d": 0.975,
+  "sr": 24000,
+  "take": "c2-manny-b",
+  "text": "That's not a thing.",
+  "who": "MANNY"
+ },
+ "2.39": {
+  "d": 1.296,
+  "sr": 44100,
+  "take": "c2-pip",
+  "text": "It's a thing now.",
+  "who": "PIP"
+ },
+ "3.01": {
+  "d": 1.91,
+  "sr": 24000,
+  "take": "c3-manny-a",
+  "text": "Who keeps doing that?",
+  "who": "MANNY"
+ },
+ "3.02": {
+  "d": 1.36,
+  "sr": 44100,
+  "take": "c3-onyx",
+  "text": "That is your tail.",
+  "who": "ONYX"
+ },
+ "3.03": {
+  "d": 1.845,
+  "sr": 44100,
+  "take": "c3-pip",
+  "text": "Your tail took my fig.",
+  "who": "PIP"
+ },
+ "3.04": {
+  "d": 4.155,
+  "sr": 24000,
+  "take": "c3-manny-a",
+  "text": "That wasn't me. I mean, it's mine, but it wasn't me.",
+  "who": "MANNY"
+ },
+ "3.05": {
+  "d": 0.99,
+  "sr": 44100,
+  "take": "c3-pip",
+  "text": "Do it again!",
+  "who": "PIP"
+ },
+ "3.06": {
+  "d": 3.4,
+  "sr": 24000,
+  "take": "c3-manny-a",
+  "text": "I didn't do it the first time! How do I put them away?",
+  "who": "MANNY"
+ },
+ "3.07": {
+  "d": 1.84,
+  "sr": 44100,
+  "take": "c3-onyx",
+  "text": "Think calm thoughts.",
+  "who": "ONYX"
+ },
+ "3.08": {
+  "d": 1.21,
+  "sr": 24000,
+  "take": "c3-manny-a",
+  "text": "I am calm!",
+  "who": "MANNY"
+ },
+ "3.09": {
+  "d": 1.155,
+  "sr": 44100,
+  "take": "c3-pip",
+  "text": "Tickling works.",
+  "who": "PIP"
+ },
+ "3.10": {
+  "d": 3.775,
+  "sr": 44100,
+  "take": "c3-onyx",
+  "text": "Three thousand years of wisdom. And tickling works.",
+  "who": "ONYX"
+ },
+ "3.11": {
+  "d": 1.8,
+  "sr": 24000,
+  "take": "c3-manny-a",
+  "text": "Actually, that's handy.",
+  "who": "MANNY"
+ },
+ "3.12": {
+  "d": 0.775,
+  "sr": 24000,
+  "take": "c3-brak",
+  "text": "Panther!",
+  "who": "TROOP"
+ },
+ "3.13": {
+  "d": 2.455,
+  "sr": 24000,
+  "take": "c3-brak",
+  "text": "Get behind me! Everybody throw fruit!",
+  "who": "BRAK"
+ },
+ "3.14": {
+  "d": 1.77,
+  "sr": 24000,
+  "take": "c3-manny-a",
+  "text": "It's me! It's Manny!",
+  "who": "MANNY"
+ },
+ "3.15": {
+  "d": 2.95,
+  "sr": 24000,
+  "take": "c3-manny-a",
+  "text": "Sorry! That was the claws. Sorry, Brak.",
+  "who": "MANNY"
+ },
+ "3.16": {
+  "d": 1.895,
+  "sr": 24000,
+  "take": "c3-brak",
+  "text": "It knows my name!",
+  "who": "BRAK"
+ },
+ "3.17": {
+  "d": 2.235,
+  "sr": 44100,
+  "take": "c3-nana",
+  "text": "Put the melons down. All of you.",
+  "who": "NANA BO"
+ },
+ "3.18": {
+  "d": 5.785,
+  "sr": 44100,
+  "take": "c3-nana",
+  "text": "Figs. Mud. And he has not washed behind his ears. This is Manny.",
+  "who": "NANA BO"
+ },
+ "3.19": {
+  "d": 3.12,
+  "sr": 44100,
+  "take": "c3-pip",
+  "text": "I told you! He still smells like Manny!",
+  "who": "PIP"
+ },
+ "3.20": {
+  "d": 4.91,
+  "sr": 24000,
+  "take": "c3-brak",
+  "text": "He's got claws. He cut the bridge in half. What if he sneezes near the little ones?",
+  "who": "BRAK"
+ },
+ "3.21": {
+  "d": 5.58,
+  "sr": 44100,
+  "take": "c3-nana",
+  "text": "One night, Manny. Outside the trees. Until they stop shaking.",
+  "who": "NANA BO"
+ },
+ "3.22": {
+  "d": 1.24,
+  "sr": 44100,
+  "take": "c3-pip",
+  "text": "That's not fair!",
+  "who": "PIP"
+ },
+ "3.23": {
+  "d": 2.49,
+  "sr": 24000,
+  "take": "c3-manny-b",
+  "text": "It's okay, Pip. It's one night.",
+  "who": "MANNY"
+ },
+ "3.24": {
+  "d": 1.925,
+  "sr": 24000,
+  "take": "c3-manny-b",
+  "text": "They looked at me like I was a monster.",
+  "who": "MANNY"
+ },
+ "3.25": {
+  "d": 4.925,
+  "sr": 44100,
+  "take": "c3-onyx",
+  "text": "They looked at you like you were a panther. It is very nearly a compliment.",
+  "who": "ONYX"
+ },
+ "3.26": {
+  "d": 4.41,
+  "sr": 24000,
+  "take": "c3-manny-b",
+  "text": "The other guardian. The Monkey. What was he like?",
+  "who": "MANNY"
+ },
+ "3.27": {
+  "d": 8.895,
+  "sr": 44100,
+  "take": "c3-onyx",
+  "text": "He was small, too. And loud. He picked his own name and would answer to no other. He was the bravest creature I ever knew.",
+  "who": "ONYX"
+ },
+ "3.28": {
+  "d": 2.99,
+  "sr": 24000,
+  "take": "c3-manny-b",
+  "text": "Claws. Claws, please.",
+  "who": "MANNY"
+ },
+ "3.29": {
+  "d": 4.505,
+  "sr": 44100,
+  "take": "c3-onyx",
+  "text": "They don't come when you're scared. They come when you've decided.",
+  "who": "ONYX"
+ },
+ "3.30": {
+  "d": 1.34,
+  "sr": 24000,
+  "take": "c3-manny-b",
+  "text": "I didn't decide that.",
+  "who": "MANNY"
+ },
+ "3.31": {
+  "d": 3.205,
+  "sr": 44100,
+  "take": "c3-onyx",
+  "text": "No. That was a moth.",
+  "who": "ONYX"
+ },
+ "3.32": {
+  "d": 3.898,
+  "sr": 44100,
+  "take": "c3-onyx",
+  "text": "Sleep, small one. We start at sunrise.",
+  "who": "ONYX"
+ },
+ "4.01": {
+  "d": 0.825,
+  "sr": 44100,
+  "take": "c4-onyx",
+  "text": "Again.",
+  "who": "ONYX"
+ },
+ "4.02": {
+  "d": 1.13,
+  "sr": 44100,
+  "take": "c4-pip",
+  "text": "Two out of ten.",
+  "who": "PIP"
+ },
+ "4.03": {
+  "d": 0.83,
+  "sr": 44100,
+  "take": "c4-onyx",
+  "text": "Again.",
+  "who": "ONYX"
+ },
+ "4.04": {
+  "d": 0.705,
+  "sr": 44100,
+  "take": "c4-pip",
+  "text": "Four.",
+  "who": "PIP"
+ },
+ "4.05": {
+  "d": 1.655,
+  "sr": 44100,
+  "take": "c4-onyx",
+  "text": "That is not training.",
+  "who": "ONYX"
+ },
+ "4.06": {
+  "d": 0.97,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "It's lunch.",
+  "who": "MANNY"
+ },
+ "4.07": {
+  "d": 3.05,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "Claws! Claws? Come on.",
+  "who": "MANNY"
+ },
+ "4.08": {
+  "d": 2.255,
+  "sr": 44100,
+  "take": "c4-pip",
+  "text": "Eight! Eight out of ten!",
+  "who": "PIP"
+ },
+ "4.09": {
+  "d": 1.82,
+  "sr": 44100,
+  "take": "c4-onyx",
+  "text": "Five. You screamed.",
+  "who": "ONYX"
+ },
+ "4.10": {
+  "d": 1.84,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "That was a happy scream.",
+  "who": "MANNY"
+ },
+ "4.11": {
+  "d": 2.915,
+  "sr": 44100,
+  "take": "c4-pip",
+  "text": "A shooting star! Make a wish.",
+  "who": "PIP"
+ },
+ "4.12": {
+  "d": 3.655,
+  "sr": 44100,
+  "take": "c4-onyx",
+  "text": "That is no star. That was a pebble off his boot.",
+  "who": "ONYX"
+ },
+ "4.13": {
+  "d": 2.585,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "It came down by the trees.",
+  "who": "MANNY"
+ },
+ "4.14": {
+  "d": 1.475,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "Pip. Hold on.",
+  "who": "MANNY"
+ },
+ "4.15": {
+  "d": 2.875,
+  "sr": 24000,
+  "take": "c4-brak",
+  "text": "Help! Somebody! The vine's going!",
+  "who": "BRAK"
+ },
+ "4.16": {
+  "d": 2.155,
+  "sr": 44100,
+  "take": "c4-pip",
+  "text": "Manny, the bridge is gone!",
+  "who": "PIP"
+ },
+ "4.17": {
+  "d": 2.1,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "Not looking down. Not looking down.",
+  "who": "MANNY"
+ },
+ "4.18": {
+  "d": 1.06,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "Grab the tail!",
+  "who": "MANNY"
+ },
+ "4.19": {
+  "d": 1.4,
+  "sr": 24000,
+  "take": "c4-brak",
+  "text": "That's a panther's tail!",
+  "who": "BRAK"
+ },
+ "4.20": {
+  "d": 2.285,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "It's my tail! Grab it!",
+  "who": "MANNY"
+ },
+ "4.21": {
+  "d": 3.535,
+  "sr": 44100,
+  "take": "c4-pip",
+  "text": "Ten! Nine. You screamed.",
+  "who": "PIP"
+ },
+ "4.22": {
+  "d": 1.08,
+  "sr": 24000,
+  "take": "c4-brak",
+  "text": "Thanks, Pancake.",
+  "who": "BRAK"
+ },
+ "4.23": {
+  "d": 0.665,
+  "sr": 44100,
+  "take": "c4-nana",
+  "text": "Arms.",
+  "who": "NANA BO"
+ },
+ "4.24": {
+  "d": 3.98,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "Nana, that wasn't a proper Leap. I had claws.",
+  "who": "MANNY"
+ },
+ "4.25": {
+  "d": 3.615,
+  "sr": 44100,
+  "take": "c4-nana",
+  "text": "You had Brak hanging off your tail. The Leap counts.",
+  "who": "NANA BO"
+ },
+ "4.26": {
+  "d": 5.255,
+  "sr": 44100,
+  "take": "c4-onyx",
+  "text": "Manny. That was only a pebble. He will be here by sunset tomorrow.",
+  "who": "ONYX"
+ },
+ "5.01": {
+  "d": 6.875,
+  "sr": 24000,
+  "take": "c5-manny-a",
+  "text": "His name's Grimhorn. He wants the Sunstone. It's under the Ring, and it's why there's water here.",
+  "who": "MANNY"
+ },
+ "5.02": {
+  "d": 2.545,
+  "sr": 24000,
+  "take": "c5-brak",
+  "text": "Then we run. We find another oasis.",
+  "who": "BRAK"
+ },
+ "5.03": {
+  "d": 4.055,
+  "sr": 44100,
+  "take": "c5-nana",
+  "text": "There is no other oasis, Brak. This is the last one.",
+  "who": "NANA BO"
+ },
+ "5.04": {
+  "d": 3.625,
+  "sr": 24000,
+  "take": "c5-manny-a",
+  "text": "If he takes the Sunstone, there's no water to come back to.",
+  "who": "MANNY"
+ },
+ "5.05": {
+  "d": 3.145,
+  "sr": 24000,
+  "take": "c5-brak",
+  "text": "Then we fight! I'll bring the melons. All of them!",
+  "who": "BRAK"
+ },
+ "5.06": {
+  "d": 8.4,
+  "sr": 24000,
+  "take": "c5-manny-a",
+  "text": "He's twice your size, Brak, and he's made of armour. I'll go. It's the guardian's job. That's me, apparently.",
+  "who": "MANNY"
+ },
+ "5.07": {
+  "d": 2.32,
+  "sr": 44100,
+  "take": "c5-pip",
+  "text": "It's a fig. For after.",
+  "who": "PIP"
+ },
+ "5.08": {
+  "d": 1.12,
+  "sr": 24000,
+  "take": "c5-manny-a",
+  "text": "After what?",
+  "who": "MANNY"
+ },
+ "5.09": {
+  "d": 1.045,
+  "sr": 44100,
+  "take": "c5-pip",
+  "text": "After you win.",
+  "who": "PIP"
+ },
+ "5.10": {
+  "d": 2.495,
+  "sr": 44100,
+  "take": "c5-nana",
+  "text": "Your sash is crooked. Come here.",
+  "who": "NANA BO"
+ },
+ "5.11": {
+  "d": 0.88,
+  "sr": 44100,
+  "take": "c5-nana",
+  "text": "Scared?",
+  "who": "NANA BO"
+ },
+ "5.12": {
+  "d": 0.91,
+  "sr": 24000,
+  "take": "c5-manny-b",
+  "text": "A lot.",
+  "who": "MANNY"
+ },
+ "5.13": {
+  "d": 4.945,
+  "sr": 44100,
+  "take": "c5-nana",
+  "text": "Good. Your grandfather wasn't. That's why it took him three tries.",
+  "who": "NANA BO"
+ },
+ "5.14": {
+  "d": 2.16,
+  "sr": 24000,
+  "take": "c5-manny-b",
+  "text": "Nana. They stayed in.",
+  "who": "MANNY"
+ },
+ "5.15": {
+  "d": 3.228,
+  "sr": 44100,
+  "take": "c5-nana",
+  "text": "Of course they did. Go on, now.",
+  "who": "NANA BO"
+ },
+ "5.16": {
+  "d": 4.245,
+  "sr": 24000,
+  "take": "c5-manny-b",
+  "text": "Any last wisdom? Something ancient?",
+  "who": "MANNY"
+ },
+ "5.17": {
+  "d": 1.36,
+  "sr": 44100,
+  "take": "c5-onyx",
+  "text": "Try not to sneeze.",
+  "who": "ONYX"
+ },
+ "5.18": {
+  "d": 3.185,
+  "sr": 44100,
+  "take": "c5-onyx",
+  "text": "Manny. You are not what I pictured.",
+  "who": "ONYX"
+ },
+ "5.19": {
+  "d": 0.67,
+  "sr": 24000,
+  "take": "c5-manny-b",
+  "text": "You said.",
+  "who": "MANNY"
+ },
+ "5.20": {
+  "d": 2.27,
+  "sr": 44100,
+  "take": "c5-onyx",
+  "text": "I know. I'm glad.",
+  "who": "ONYX"
+ },
+ "6.01": {
+  "d": 7.221,
+  "fx": "giantvoice.py 0.78 (slower and deeper, an octave under, the helm); as recorded: takes/c6-giant-src. build.py takes the speaker's level from lv (the recording) and plays this file g times louder",
+  "g": 1.267,
+  "lv": "takes/c6-giant-src/6.01.flac",
+  "sr": 24000,
+  "take": "c6-grim-a",
+  "text": "A small sun. Under a small rock. On a very small world.",
+  "who": "GRIMHORN"
+ },
+ "6.02": {
+  "d": 3.324,
+  "fx": "giantvoice.py 0.78 (slower and deeper, an octave under, the helm); as recorded: takes/c6-giant-src. build.py takes the speaker's level from lv (the recording) and plays this file g times louder",
+  "g": 1.267,
+  "lv": "takes/c6-giant-src/6.02.flac",
+  "sr": 24000,
+  "take": "c6-grim-a",
+  "text": "And a small... what are you?",
+  "who": "GRIMHORN"
+ },
+ "6.03": {
+  "d": 1.71,
+  "sr": 24000,
+  "take": "c6-manny-a",
+  "text": "I'm the guardian.",
+  "who": "MANNY"
+ },
+ "6.04": {
+  "d": 2.401,
+  "fx": "giantvoice.py 0.78 (slower and deeper, an octave under, the helm); as recorded: takes/c6-giant-src. build.py takes the speaker's level from lv (the recording) and plays this file g times louder",
+  "g": 1.267,
+  "lv": "takes/c6-giant-src/6.04.flac",
+  "sr": 24000,
+  "take": "c6-grim-a",
+  "text": "You are a monkey.",
+  "who": "GRIMHORN"
+ },
+ "6.05": {
+  "d": 0.67,
+  "sr": 24000,
+  "take": "c6-manny-a",
+  "text": "Partly.",
+  "who": "MANNY"
+ },
+ "6.06": {
+  "d": 5.574,
+  "fx": "giantvoice.py 0.78 (slower and deeper, an octave under, the helm); as recorded: takes/c6-giant-src. build.py takes the speaker's level from lv (the recording) and plays this file g times louder",
+  "g": 1.267,
+  "lv": "takes/c6-giant-src/6.06.flac",
+  "sr": 24000,
+  "take": "c6-grim-a",
+  "text": "Four hundred suns. Not one was guarded by a pet.",
+  "who": "GRIMHORN"
+ },
+ "6.07": {
+  "d": 4.837,
+  "fx": "giantvoice.py 0.78 (slower and deeper, an octave under, the helm); as recorded: takes/c6-giant-src. build.py takes the speaker's level from lv (the recording) and plays this file g times louder",
+  "g": 1.267,
+  "lv": "takes/c6-giant-src/6.07.flac",
+  "sr": 24000,
+  "take": "c6-grim-a",
+  "text": "Get. Off. My. Head.",
+  "who": "GRIMHORN"
+ },
+ "6.08": {
+  "d": 1.725,
+  "sr": 44100,
+  "take": "c6-onyx",
+  "text": "Manny, the fist! Move!",
+  "who": "ONYX"
+ },
+ "6.09": {
+  "d": 1.72,
+  "sr": 24000,
+  "take": "c6-manny-a",
+  "text": "Oh. That's high.",
+  "who": "MANNY"
+ },
+ "6.10": {
+  "d": 2.247,
+  "fx": "giantvoice.py 0.78 (slower and deeper, an octave under, the helm); as recorded: takes/c6-giant-src. build.py takes the speaker's level from lv (the recording) and plays this file g times louder",
+  "g": 1.267,
+  "lv": "takes/c6-giant-src/6.10.flac",
+  "sr": 24000,
+  "take": "c6-grim-a",
+  "text": "Four hundred and one.",
+  "who": "GRIMHORN"
+ },
+ "6.11": {
+  "d": 3.17,
+  "sr": 44100,
+  "take": "1.19 (reuse: 1.29-3.16 s, with a tail)",
+  "text": "Everyone's good at falling, Manny.",
+  "who": "NANA BO (REMEMBERED)"
+ },
+ "6.12": {
+  "d": 2.165,
+  "sr": 24000,
+  "take": "c6-manny-a",
+  "text": "The trick is what you do after.",
+  "who": "MANNY"
+ },
+ "6.13": {
+  "d": 0.668,
+  "sr": 44100,
+  "take": "c6-onyx",
+  "text": "They come when you've decided.",
+  "who": "ONYX"
+ },
+ "6.14": {
+  "d": 1.415,
+  "sr": 24000,
+  "take": "c6-manny-a",
+  "text": "When I've decided.",
+  "who": "MANNY"
+ },
+ "6.15": {
+  "d": 1.837,
+  "fx": "giantvoice.py 0.78 (slower and deeper, an octave under, the helm); as recorded: takes/c6-giant-src. build.py takes the speaker's level from lv (the recording) and plays this file g times louder",
+  "g": 1.267,
+  "lv": "takes/c6-giant-src/6.15.flac",
+  "sr": 24000,
+  "take": "c6-grim-a",
+  "text": "What are you?",
+  "who": "GRIMHORN"
+ },
+ "6.16": {
+  "d": 2.185,
+  "sr": 24000,
+  "take": "c6-manny-a",
+  "text": "I'm Manther.",
+  "who": "MANNY"
+ },
+ "6.17": {
+  "d": 1.689,
+  "fx": "giantvoice.py 0.78 (slower and deeper, an octave under, the helm); as recorded: takes/c6-giant-src. build.py takes the speaker's level from lv (the recording) and plays this file g times louder",
+  "g": 1.267,
+  "lv": "takes/c6-giant-src/6.17.flac",
+  "sr": 24000,
+  "take": "c6-grim-b",
+  "text": "That's new.",
+  "who": "GRIMHORN"
+ },
+ "6.18": {
+  "d": 1.952,
+  "fx": "giantvoice.py 0.78 (slower and deeper, an octave under, the helm); as recorded: takes/c6-giant-src. build.py takes the speaker's level from lv (the recording) and plays this file g times louder",
+  "g": 1.267,
+  "lv": "takes/c6-giant-src/6.18.flac",
+  "sr": 24000,
+  "take": "c6-grim-b",
+  "text": "I meant to do that.",
+  "who": "GRIMHORN"
+ },
+ "6.19": {
+  "d": 1.02,
+  "sr": 44100,
+  "take": "c6-onyx",
+  "text": "Not again!",
+  "who": "ONYX"
+ },
+ "6.20": {
+  "d": 1.625,
+  "sr": 24000,
+  "take": "c6-manny-b",
+  "text": "Yes. Again.",
+  "who": "MANNY"
+ },
+ "6.21": {
+  "d": 2.181,
+  "fx": "x1.6 (resampled 5/8: faster and higher); the slow original is in takes/c6-small-src",
+  "sr": 24000,
+  "take": "c6-grim-b",
+  "text": "You scratched it! Do you know how long that takes to polish?",
+  "who": "GRIMHORN"
+ },
+ "6.22": {
+  "d": 1.19,
+  "sr": 24000,
+  "take": "c6-manny-b",
+  "text": "You're tiny.",
+  "who": "MANNY"
+ },
+ "6.23": {
+  "d": 2.619,
+  "fx": "x1.6 (resampled 5/8: faster and higher); the slow original is in takes/c6-small-src",
+  "sr": 24000,
+  "take": "c6-grim-b",
+  "text": "I am compact! Put me down! I have taken four hundred suns!",
+  "who": "GRIMHORN"
+ },
+ "6.24": {
+  "d": 1.065,
+  "sr": 24000,
+  "take": "c6-manny-b",
+  "text": "Not this one.",
+  "who": "MANNY"
+ },
+ "6.25": {
+  "d": 1.078,
+  "fx": "x1.6 (resampled 5/8: faster and higher); the slow original is in takes/c6-small-src",
+  "sr": 24000,
+  "take": "c6-grim-b",
+  "text": "This isn't over, monkey!",
+  "who": "GRIMHORN"
+ },
+ "6.26": {
+  "d": 0.85,
+  "sr": 24000,
+  "take": "c6-manny-b",
+  "text": "Manther.",
+  "who": "MANNY"
+ },
+ "6.27": {
+  "d": 0.35,
+  "fx": "x1.6 (resampled 5/8: faster and higher); the slow original is in takes/c6-small-src",
+  "sr": 24000,
+  "take": "c6-grim-b",
+  "text": "Whatever!",
+  "who": "GRIMHORN"
+ },
+ "6.28": {
+  "d": 2.345,
+  "sr": 44100,
+  "take": "c6-onyx",
+  "text": "Seven out of ten. You screamed.",
+  "who": "ONYX"
+ },
+ "6.29": {
+  "d": 1.155,
+  "sr": 24000,
+  "take": "c6-manny-b",
+  "text": "That was a roar.",
+  "who": "MANNY"
+ },
+ "6.30": {
+  "d": 0.52,
+  "sr": 44100,
+  "take": "c6-onyx",
+  "text": "Eight.",
+  "who": "ONYX"
+ },
+ "7.01": {
+  "d": 2.155,
+  "sr": 24000,
+  "take": "c7-brak",
+  "text": "Where is he? Let me at him!",
+  "who": "BRAK"
+ },
+ "7.02": {
+  "d": 1.895,
+  "sr": 24000,
+  "take": "c7-brak",
+  "text": "We'll say I helped.",
+  "who": "BRAK"
+ },
+ "7.03": {
+  "d": 1.08,
+  "sr": 44100,
+  "take": "c7-pip",
+  "text": "Ten out of ten!",
+  "who": "PIP"
+ },
+ "7.04": {
+  "d": 0.97,
+  "sr": 44100,
+  "take": "c7-nana",
+  "text": "Did you scream?",
+  "who": "NANA BO"
+ },
+ "7.05": {
+  "d": 0.655,
+  "sr": 24000,
+  "take": "c7-manny",
+  "text": "A bit.",
+  "who": "MANNY"
+ },
+ "7.06": {
+  "d": 1.065,
+  "sr": 44100,
+  "take": "c7-nana",
+  "text": "That's my boy.",
+  "who": "NANA BO"
+ },
+ "7.07": {
+  "d": 1.915,
+  "sr": 44100,
+  "take": "c7-pip",
+  "text": "Manny. Claws.",
+  "who": "PIP"
+ },
+ "7.08": {
+  "d": 0.67,
+  "sr": 24000,
+  "take": "c7-manny",
+  "text": "Oh. Hang on.",
+  "who": "MANNY"
+ },
+ "7.09": {
+  "d": 0.715,
+  "sr": 44100,
+  "take": "c7-onyx",
+  "text": "There.",
+  "who": "ONYX"
+ },
+ "7.10": {
+  "d": 2.32,
+  "sr": 24000,
+  "take": "c7-brak",
+  "text": "Three cheers for Chief Pancake!",
+  "who": "BRAK"
+ },
+ "7.11": {
+  "d": 0.88,
+  "fx": "x1.68 (4.5 dB up: spoken very low)",
+  "sr": 24000,
+  "take": "c7-manny",
+  "text": "Manther.",
+  "who": "MANNY"
+ },
+ "7.12": {
+  "d": 0.88,
+  "sr": 24000,
+  "take": "c7-brak",
+  "text": "Manther!",
+  "who": "BRAK"
+ },
+ "7.13": {
+  "d": 2.649,
+  "sr": 24000,
+  "take": "troop.py (nine voices made of five: takes/c7-troop-src)",
+  "text": "Manther! Manther! Manther!",
+  "who": "TROOP"
+ },
+ "7.14": {
+  "d": 0.985,
+  "sr": 44100,
+  "take": "c7-onyx",
+  "text": "He'll be back.",
+  "who": "ONYX"
+ },
+ "7.15": {
+  "d": 1.905,
+  "sr": 24000,
+  "take": "c7-manny",
+  "text": "With what? We broke his armour.",
+  "who": "MANNY"
+ },
+ "7.16": {
+  "d": 3.985,
+  "fx": "giantvoice.py 0.66 with AIR=0.42 WET=0.34 GAIN=1.6 (slower and deeper, an octave under, the helm); as recorded: takes/c6-giant-src. build.py takes the speaker's level from lv (the recording) and plays this file g times louder",
+  "g": 1.0,
+  "lv": "takes/c6-giant-src/7.16.flac",
+  "sr": 24000,
+  "take": "c7-grim",
+  "text": "Round two.",
+  "who": "GRIMHORN"
+ },
+ "C.01": {
+  "copy": true,
+  "d": 3.075,
+  "fx": "0.01 up to its \"a\" (request 47: overrides.json asked for this reuse)",
+  "sr": 44100,
+  "take": "c0-onyx",
+  "text": "Three thousand years I have waited in the dark for a—",
+  "who": "ONYX"
+ },
+ "C.02": {
+  "d": 0.57,
+  "sr": 24000,
+  "take": "c7-manny",
+  "text": "Sorry!",
+  "who": "MANNY"
+ },
+ "C.03": {
+  "d": 1.905,
+  "sr": 44100,
+  "take": "c7-nana",
+  "text": "That was your grandfather's.",
+  "who": "NANA BO"
+ },
+ "C.04": {
+  "copy": true,
+  "d": 3.2,
+  "fx": "6.01 (the giant's voice as made by giantvoice.py) up to its second \"small\" (request 47)",
+  "g": 1.267,
+  "lv": "takes/c6-giant-src/6.01.flac",
+  "sr": 24000,
+  "take": "c6-grim-a",
+  "text": "A small sun. Under a small—",
+  "who": "GRIMHORN"
+ },
+ "C.05": {
+  "d": 1.181,
+  "fx": "x1.6 (resampled 5/8: faster and higher), 4 dB up; the slow original is in takes/c6-small-src",
+  "sr": 24000,
+  "take": "c7-grim",
+  "text": "Sorry. Can I go again?",
+  "who": "GRIMHORN"
+ },
+ "C.06": {
+  "d": 1.14,
+  "sr": 44100,
+  "take": "c7-pip",
+  "text": "Two out of ten.",
+  "who": "PIP"
+ },
+ "C.07": {
+  "d": 0.55,
+  "sr": 44100,
+  "take": "c7-onyx",
+  "text": "Cut.",
+  "who": "ONYX"
+ },
+ "x.aah1": {
+  "d": 1.37,
+  "sr": 24000,
+  "take": "c2-manny-a",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.aah2": {
+  "d": 0.91,
+  "sr": 24000,
+  "take": "c2-manny-a",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.aah3": {
+  "d": 1.91,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.dive": {
+  "d": 0.91,
+  "sr": 24000,
+  "take": "x.aah2 (a copy under a name of its own: see NOTES, request 20, Found)",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.fall": {
+  "copy": "x.aah3",
+  "d": 1.91,
+  "sr": 24000,
+  "take": "x.aah3 (a copy under a name of its own: a recording used twice does not play the second time; NOTES, request 20)",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.haha": {
+  "d": 2.18,
+  "sr": 24000,
+  "take": "c3-manny-a",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.hee": {
+  "d": 1.98,
+  "sr": 24000,
+  "take": "c3-manny-a",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.no": {
+  "d": 0.92,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.oof": {
+  "d": 0.85,
+  "sr": 24000,
+  "take": "c2-manny-a",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.oof2": {
+  "d": 0.39,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.ow1": {
+  "d": 0.38,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.ow2": {
+  "d": 0.37,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.ow3": {
+  "d": 0.37,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.ow4": {
+  "d": 0.33,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.pan1": {
+  "d": 0.57,
+  "sr": 44100,
+  "take": "c3-nana",
+  "text": "",
+  "who": "TROOP"
+ },
+ "x.pan2": {
+  "d": 0.68,
+  "sr": 44100,
+  "take": "c3-pip",
+  "text": "",
+  "who": "TROOP"
+ },
+ "x.pan3": {
+  "d": 0.81,
+  "sr": 24000,
+  "take": "c3-manny-a",
+  "text": "",
+  "who": "TROOP"
+ },
+ "x.snz1": {
+  "d": 2.28,
+  "sr": 24000,
+  "take": "c3-manny-a",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.snz2": {
+  "d": 1.43,
+  "sr": 24000,
+  "take": "c3-manny-a",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.sqk": {
+  "copy": true,
+  "d": 0.6,
+  "fx": "the \"rock\" of 6.01, to be played at about twice its speed: the giant's voice jumping to a squeak (request 47)",
+  "g": 1.267,
+  "lv": "takes/c6-giant-src/6.01.flac",
+  "sr": 24000,
+  "take": "c6-grim-a",
+  "text": "",
+  "who": "GRIMHORN"
+ },
+ "x.waah": {
+  "d": 1.2,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.whoa": {
+  "d": 0.58,
+  "sr": 24000,
+  "take": "c1-manny",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.whoa2": {
+  "d": 0.73,
+  "sr": 24000,
+  "take": "c2-manny-a",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.woo": {
+  "d": 1.23,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "",
+  "who": "MANNY"
+ },
+ "x.yah": {
+  "d": 0.7,
+  "sr": 24000,
+  "take": "c4-manny",
+  "text": "",
+  "who": "MANNY"
+ }
+}

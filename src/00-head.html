@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MANTHER — a 3D film you can turn</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0706; overflow: hidden; color: #f3e9dc;
+    font: 13px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+  #c { position: fixed; left: 0; top: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; opacity: 0; transition: opacity 1s ease; outline: none; }
+  #c.on { opacity: 1; }
+  #c.drag { cursor: grabbing; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; }
+  svg { display: block; fill: currentColor; }
+
+  /* before it starts */
+  #poster { position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 2; pointer-events: none; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    padding: 6vh 16px 96px; box-sizing: border-box; opacity: 0; transition: opacity .5s ease; background: radial-gradient(ellipse at 50% 55%, rgba(0, 0, 0, 0) 30%, rgba(8, 4, 3, .5) 100%); }
+  body.on #poster { opacity: 1; }
+  body.started #poster { opacity: 0; visibility: hidden; transition: opacity .35s ease, visibility 0s linear .35s; }
+  #ttl { text-align: center; text-shadow: 0 2px 14px rgba(0, 0, 0, .75); }
+  #ttl b { display: block; font-size: clamp(26px, 6vw, 58px); line-height: 1; font-weight: 900; font-style: italic; letter-spacing: .04em; text-transform: uppercase; }
+  #ttl span { display: block; margin-top: .5em; font-size: clamp(11px, 1.7vw, 15px); letter-spacing: .5em; text-indent: .5em; text-transform: uppercase; color: #ffc98a; }
+  #big { pointer-events: auto; width: 92px; height: 92px; border-radius: 50%; background: rgba(14, 8, 6, .55); border: 2px solid rgba(255, 236, 214, .9); display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, .45); transition: transform .15s ease, background .15s ease; }
+  #big:hover, #big:focus-visible { transform: scale(1.07); background: rgba(190, 40, 30, .8); outline: none; }
+  #big svg { width: 38px; height: 38px; margin-left: 6px; }
+  #tip { text-align: center; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; text-shadow: 0 1px 8px #000; opacity: .92; }
+
+  /* while it runs */
+  #hint { position: fixed; left: 0; right: 0; bottom: 70px; z-index: 2; text-align: center; pointer-events: none; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; text-shadow: 0 1px 8px #000, 0 0 2px #000; opacity: 0; transition: opacity .6s ease; }
+  body.started #hint { opacity: .9; }
+  body.started.used:not(.ended) #hint { opacity: 0; }
+  #bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; align-items: center; gap: 6px; padding: 26px 12px calc(10px + env(safe-area-inset-bottom, 0px)); box-sizing: border-box;
+    background: linear-gradient(to top, rgba(8, 4, 3, .82), rgba(8, 4, 3, 0)); opacity: 0; transition: opacity .5s ease; }
+  body.on #bar { opacity: 1; }
+  #bar button { flex: none; min-width: 40px; height: 40px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; letter-spacing: .02em; }
+  #bar button:hover, #bar button:focus-visible { background: rgba(255, 236, 214, .16); outline: none; }
+  #bar button:focus-visible { box-shadow: 0 0 0 2px rgba(255, 236, 214, .8) inset; }
+  #bar svg { width: 22px; height: 22px; }
+  #bar .off { display: none; }
+  #bar button[hidden] { display: none; }
+  #bFull .i-off, body.full #bFull .i-on { display: none; }
+  body.full #bFull .i-off { display: block; }
+  #bPlay .i-pause, #bPlay .i-again { display: none; }
+  body.playing #bPlay .i-play, body.playing #bPlay .i-again { display: none; }
+  body.playing #bPlay .i-pause { display: block; }
+  body.ended:not(.playing) #bPlay .i-play { display: none; }
+  body.ended:not(.playing) #bPlay .i-again { display: block; }
+  #bSnd[aria-pressed="false"] .i-on, #bSnd[aria-pressed="true"] .i-mute { display: none; }
+  #clock { flex: none; font-variant-numeric: tabular-nums; font-size: 12px; opacity: .9; min-width: 74px; text-align: center; }
+  #seek { height: 40px; background: transparent; cursor: pointer; -webkit-appearance: none; appearance: none; --p: 0%; outline: none; touch-action: none; }
+  #seek::-webkit-slider-runnable-track { height: 5px; border-radius: 3px; background: linear-gradient(to right, #ff5a36 var(--p), rgba(255, 236, 214, .3) var(--p)); }
+  #seek::-moz-range-track { height: 5px; border-radius: 3px; background: linear-gradient(to right, #ff5a36 var(--p), rgba(255, 236, 214, .3) var(--p)); }
+  #seek::-webkit-slider-thumb { -webkit-appearance: none; width: 15px; height: 15px; margin-top: -5px; border-radius: 50%; background: #fff3e4; border: 0; box-shadow: 0 1px 4px rgba(0, 0, 0, .6); }
+  #seek::-moz-range-thumb { width: 15px; height: 15px; border-radius: 50%; background: #fff3e4; border: 0; box-shadow: 0 1px 4px rgba(0, 0, 0, .6); }
+  #seek:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 3px rgba(255, 90, 54, .7); }
+  #seek:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 3px rgba(255, 90, 54, .7); }
+
+  #seekWrap { flex: 1 1 auto; min-width: 40px; height: 40px; margin: 0 4px; position: relative; display: block; }
+  #seekWrap #seek { width: 100%; margin: 0; display: block; }
+  #marks { position: absolute; left: 7px; right: 7px; top: 50%; height: 0; pointer-events: none; }
+  #marks i { position: absolute; top: -6px; width: 2px; height: 12px; margin-left: -1px; border-radius: 1px; background: rgba(255, 236, 214, .8); }
+  #bCC { font-size: 12px; letter-spacing: .04em; }
+  #bCC[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
+  #menu { position: fixed; right: 10px; bottom: calc(60px + env(safe-area-inset-bottom, 0px)); z-index: 5; min-width: 248px; max-width: calc(100vw - 20px); max-height: calc(100vh - 90px); overflow: auto; box-sizing: border-box; padding: 6px; border-radius: 10px;
+    background: rgba(14, 8, 6, .93); box-shadow: 0 8px 30px rgba(0, 0, 0, .55); display: flex; flex-direction: column; }
+  #menu[hidden] { display: none; }
+  #menu button { display: flex; gap: 10px; align-items: baseline; padding: 9px 10px; border-radius: 6px; text-align: left; font-size: 13px; }
+  #menu button i { flex: none; width: 12px; font-style: normal; opacity: .6; }
+  #menu button span { flex: 1 1 auto; }
+  #menu button em { flex: none; font-style: normal; font-size: 11px; opacity: .65; font-variant-numeric: tabular-nums; }
+  #menu button:disabled { opacity: .42; cursor: default; }
+  #menu button:not(:disabled):hover, #menu button:focus-visible { background: rgba(255, 236, 214, .16); outline: none; }
+  #sub { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(78px + env(safe-area-inset-bottom, 0px)); z-index: 2; width: max-content; max-width: min(88vw, 940px); box-sizing: border-box; padding: 2px 10px; text-align: center; white-space: pre-line; pointer-events: none;
+    font-size: clamp(15px, 2.5vw, 27px); line-height: 1.28; font-weight: 600; color: #fff; text-shadow: 0 0 3px #000, 0 0 6px rgba(0, 0, 0, .95), 0 2px 8px rgba(0, 0, 0, .9); }
+  #sub[hidden] { display: none; }
+  body.started:not(.ended) #hint { bottom: auto; top: 14px; }
+  #load { position: fixed; left: 0; top: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; z-index: 4; letter-spacing: .3em; text-transform: uppercase; font-size: 12px; transition: opacity .6s ease; }
+  body.on #load { opacity: 0; visibility: hidden; pointer-events: none; animation: none; transition: opacity .6s ease, visibility 0s linear .6s; }
+  #load:not(.err) { animation: breathe 1.5s ease-in-out infinite; }
+  @keyframes breathe { 50% { opacity: .35; } }
+  #load.err { opacity: 1 !important; text-transform: none; letter-spacing: .02em; font-size: 14px; }
+  @media (max-width: 560px) { #clock { min-width: 0; font-size: 11px; } #bar { gap: 2px; padding-left: 6px; padding-right: 6px; } #bar button { min-width: 36px; } #seekWrap { margin: 0 2px; } #big { width: 78px; height: 78px; } #hint { font-size: 11px; } }
+  @media (max-width: 380px) { #clock b { display: none; } }
+</style>
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="Manther, a 3D animated film, shown here as far as it has been built: the opening. A voice in the dark has waited three thousand years for a champion; then a small brown monkey falls out of a fig tree, hitting every branch, while his little sister scores the fall. Then the title. Drag to turn the view at any time."></canvas>
+<div id="poster">
+  <div id="ttl"><b>Manther</b><span>a TheKings Toons film</span></div>
+  <button id="big" type="button" aria-label="Play the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></button>
+  <div id="tip">drag to look round it · any time, even while it plays</div>
+</div>
+<div id="hint" aria-live="polite">drag to rotate · scroll or pinch to zoom</div>
+<div id="bar" role="group" aria-label="Film controls">
+  <button id="bPlay" type="button" aria-label="Play" title="Play / pause (space)">
+    <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>
+    <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg>
+    <svg class="i-again" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a7 7 0 1 1-6.7 9h2.1A5 5 0 1 0 12 7v3L7 6l5-4z"/></svg>
+  </button>
+  <span id="seekWrap"><input id="seek" type="range" min="0" max="60" step="0.01" value="0" aria-label="Position in the film"><span id="marks" aria-hidden="true"></span></span>
+  <span id="clock">0:00<b id="clockEnd"> / 0:00</b></span>
+  <button id="bCh" type="button" aria-label="Chapters" aria-haspopup="menu" aria-expanded="false" title="Chapters">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3v2.4H4zM9 6h11v2.4H9zM4 10.8h3v2.4H4zM9 10.8h11v2.4H9zM4 15.6h3V18H4zM9 15.6h11V18H9z"/></svg>
+  </button>
+  <button id="bCC" type="button" aria-pressed="true" aria-label="Subtitles" title="Subtitles on / off (C)">CC</button>
+  <button id="bSpeed" type="button" aria-label="Playback speed" title="Speed: full, half, quarter (S)">1×</button>
+  <button id="bSnd" type="button" aria-pressed="true" aria-label="Sound" title="Sound on / off (M)">
+    <svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM15.5 8.5a5 5 0 0 1 0 7l-1.2-1.2a3.3 3.3 0 0 0 0-4.6zM18 6a8.5 8.5 0 0 1 0 12l-1.2-1.2a6.8 6.8 0 0 0 0-9.6z"/></svg>
+    <svg class="i-mute" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM15.3 9.3l1.9 1.9 1.9-1.9 1.2 1.2-1.9 1.9 1.9 1.9-1.2 1.2-1.9-1.9-1.9 1.9-1.2-1.2 1.9-1.9-1.9-1.9z"/></svg>
+  </button>
+  <button id="bHome" type="button" aria-label="Reset the view" title="Back to the film's own camera (H)">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8h-2a6 6 0 1 1-1.8-4.3L13.5 10H20V3.5l-2.4 2.4A8 8 0 0 0 12 4z"/><circle cx="12" cy="12" r="2.2"/></svg>
+  </button>
+  <button id="bFull" type="button" aria-label="Full screen" title="Full screen (F)" hidden>
+    <svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v2H6v4H4zM14 4h6v6h-2V6h-4zM4 14h2v4h4v2H4zM18 14h2v6h-6v-2h4z"/></svg>
+    <svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h2v6H4V8h4zM14 4h2v4h4v2h-6zM4 14h6v6H8v-4H4zM14 14h6v2h-4v4h-2z"/></svg>
+  </button>
+</div>
+<div id="menu" role="menu" aria-label="Chapters" hidden></div>
+<div id="sub" aria-live="off" hidden></div>
+<div id="load">sharpening the claws…</div>

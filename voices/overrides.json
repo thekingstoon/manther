@@ -1,0 +1,8 @@
+{
+  "2.11": { "say": "I'm not going to fall.", "cut_after": "to", "cut_into": 0.42, "note": "cut inside 'fall'" },
+  "2.17": { "say": "At last. Step into the light, champion, and let me look at you.", "cut_after": "and" },
+  "6.13": { "say": "They come when you've decided.", "cut_after": "when" },
+  "6.11": { "reuse": "1.19", "from": "everyone's", "to": "manny" },
+  "C.01": { "reuse": "0.01", "to": "a" },
+  "C.04": { "reuse": "6.01", "to": "small", "nth": 2 }
+}

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manther — sound samples</title>
+<style>
+  :root { --bg: #0b0706; --panel: #17100d; --panel2: #1f1611; --line: #33261f; --ink: #f3e9dc; --mute: #b9a898; --amber: #ffc98a; --rec: #d8cbbd; --a: #ff8f63; --b: #ffc98a; --c: #7fd6c2; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+  body { padding: 0 16px 64px; }
+  .wrap { max-width: 940px; margin: 0 auto; }
+  header { padding: 28px 0 6px; }
+  header b { display: block; font-size: 12px; letter-spacing: .5em; text-transform: uppercase; color: var(--amber); }
+  h1 { margin: 6px 0 10px; font-size: clamp(26px, 5vw, 40px); line-height: 1.05; font-weight: 900; font-style: italic; letter-spacing: .03em; text-transform: uppercase; }
+  h2 { margin: 0 0 6px; font-size: 20px; line-height: 1.2; font-weight: 800; }
+  h3 { margin: 0; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); font-weight: 700; }
+  p { margin: 0 0 10px; max-width: 68ch; color: var(--mute); }
+  p strong, li strong { color: var(--ink); font-weight: 600; }
+  section { margin-top: 30px; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+  svg { display: block; fill: currentColor; }
+
+  /* what is sounding now: stays in view */
+  #now { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 12px; margin: 14px -16px 0; padding: 10px 16px; background: rgba(11, 7, 6, .92); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+  #stop { flex: none; display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 14px 0 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); font-weight: 700; font-size: 13px; }
+  #stop:hover { background: var(--panel2); }
+  #stop[disabled] { opacity: .45; cursor: default; }
+  #stop svg { width: 12px; height: 12px; }
+  #what { flex: 1 1 auto; min-width: 0; font-size: 13px; color: var(--mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #what strong { color: var(--ink); font-weight: 600; }
+  #scope { flex: none; width: 190px; height: 36px; border-radius: 6px; background: var(--panel); border: 1px solid var(--line); }
+  @media (max-width: 560px) { #scope { width: 96px; } }
+
+  /* the four ways */
+  .ways { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .ways li { padding: 10px 12px; border-radius: 8px; background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--k); font-size: 13px; line-height: 1.4; color: var(--mute); }
+  .ways li strong { display: block; font-size: 14px; color: var(--k); font-weight: 800; }
+  .k-rec { --k: var(--rec); } .k-voice { --k: var(--a); } .k-monkey { --k: var(--b); } .k-toy { --k: var(--c); }
+  @media (max-width: 720px) { .ways { grid-template-columns: repeat(2, 1fr); } }
+
+  .mode { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 18px 0 4px; }
+  .seg { display: inline-flex; padding: 3px; border-radius: 8px; background: var(--panel); border: 1px solid var(--line); }
+  .seg button { height: 32px; padding: 0 14px; border-radius: 6px; font-size: 13px; font-weight: 700; color: var(--mute); }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: #1a110d; }
+  .mode small { color: var(--mute); font-size: 12.5px; }
+
+  .moment { display: grid; grid-template-columns: minmax(170px, 1.25fr) repeat(4, 1fr); gap: 8px; align-items: stretch; padding: 12px 0; border-top: 1px solid var(--line); }
+  .moment:last-child { border-bottom: 1px solid var(--line); }
+  .moment .hd { padding-right: 8px; }
+  .moment .hd strong { display: block; font-size: 16px; line-height: 1.25; }
+  .moment .hd time { font-size: 12px; letter-spacing: .08em; color: var(--amber); font-variant-numeric: tabular-nums; }
+  .moment .hd span { display: block; margin-top: 2px; font-size: 12.5px; line-height: 1.4; color: var(--mute); }
+  @media (max-width: 720px) { .moment { grid-template-columns: repeat(2, 1fr); } .moment .hd { grid-column: 1 / -1; } }
+
+  /* a button that plays */
+  .pb { position: relative; overflow: hidden; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 8px 12px; border-radius: 8px; background: var(--panel); border: 1px solid var(--line); text-align: left; transition: background .12s ease, border-color .12s ease; }
+  .pb:hover { background: var(--panel2); border-color: var(--k, var(--mute)); }
+  .pb .ic { flex: none; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--k, var(--ink)); color: #1a110d; }
+  .pb .ic svg { width: 11px; height: 11px; }
+  .pb .ic .i-stop, .pb.on .ic .i-play { display: none; }
+  .pb.on .ic .i-stop { display: block; }
+  .pb .tx { position: relative; z-index: 1; min-width: 0; font-size: 13.5px; font-weight: 700; line-height: 1.25; }
+  .pb .tx small { display: block; font-size: 11.5px; font-weight: 500; color: var(--mute); font-variant-numeric: tabular-nums; }
+  .pb .bar { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; transform-origin: 0 50%; transform: scaleX(var(--p, 0)); background: var(--k, var(--ink)); opacity: 0; pointer-events: none; }
+  .pb.on { border-color: var(--k, var(--ink)); }
+  .pb.on .bar { opacity: .2; }
+  .pb.wait { opacity: .6; }
+
+  .group { margin-top: 18px; }
+  .chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; margin-top: 8px; }
+  .chips .pb { min-height: 46px; }
+  .chips .pb .ic { width: 24px; height: 24px; background: var(--amber); }
+  .chips .pb .ic svg { width: 9px; height: 9px; }
+  #err { display: none; margin: 16px 0 0; padding: 10px 12px; border-radius: 8px; border: 1px solid #a5382c; background: #2a120e; color: #ffd9cf; font-size: 13.5px; }
+  footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--mute); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <b>Manther</b>
+    <h1>Sound samples</h1>
+    <p>Press a button to hear it. Except where it says <strong>recorded</strong>, every sound here is built by your browser at the moment you press. Nothing in the film has been changed: the built screams are proposals, and none is in it yet.</p>
+  </header>
+
+  <div id="now" role="region" aria-label="Now playing">
+    <button id="stop" type="button" disabled><svg viewBox="0 0 12 12" aria-hidden="true"><rect width="12" height="12" rx="1.5"/></svg>Stop</button>
+    <div id="what" aria-live="polite">Nothing playing</div>
+    <canvas id="scope" width="380" height="72" aria-hidden="true"></canvas>
+  </div>
+  <div id="err" role="alert"></div>
+
+  <section aria-labelledby="h-cry">
+    <h2 id="h-cry">The screams: recorded, or built?</h2>
+    <p>The film has seventeen yelps so far, each one Manny’s recorded voice reading a word (the eleven below, and six of them heard again later: four in the shrine, two in chapter 3). A voice that reads out “aah” does not scream, and after the fall Pip says <strong>“You screamed again.”</strong> Below are three ways to build the screams instead, beside what the film has now.</p>
+    <ul class="ways" id="ways"></ul>
+    <div class="mode">
+      <div class="seg" role="group" aria-label="What a button plays">
+        <button type="button" data-mode="alone" aria-pressed="true">The cry alone</button>
+        <button type="button" data-mode="scene" aria-pressed="false">The whole moment</button>
+      </div>
+      <small id="modeNote"></small>
+    </div>
+    <div id="moments"></div>
+  </section>
+
+  <section aria-labelledby="h-kit">
+    <h2 id="h-kit">Already in the film</h2>
+    <p id="kitIntro"></p>
+    <div class="mode">
+      <div class="seg" role="group" aria-label="How loud these play">
+        <button type="button" data-level="up" aria-pressed="true">Brought up</button>
+        <button type="button" data-level="film" aria-pressed="false">As in the film</button>
+      </div>
+      <small id="levelNote"></small>
+    </div>
+    <div id="kit"></div>
+  </section>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>
+/*FILM*/
+</script>
+<script>
+/*CRY*/
+</script>
+<script>
+window.BOARD = /*DATA*/;
+</script>
+<script>
+(() => {
+  const B = window.BOARD, $ = (s) => document.querySelector(s), el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html !== undefined) e.innerHTML = html; return e; };
+  const ICON = '<span class="ic" aria-hidden="true"><svg class="i-play" viewBox="0 0 12 12"><path d="M2.5 1v10l8.5-5z"/></svg><svg class="i-stop" viewBox="0 0 12 12"><rect x="1.5" y="1.5" width="9" height="9" rx="1"/></svg></span>';
+  const WAYS = [['rec', 'Now', 'Recorded', 'Manny’s voice reading the word. This is what the film plays today.'], ['voice', 'A', 'His voice, built', 'A throat his size and pitch, made to scream: hoarse, with a crack in it.'], ['monkey', 'B', 'Monkey', 'A smaller throat used the way an animal uses it: shrieks and chatter.'], ['toy', 'C', 'Slide whistle', 'No throat at all. A whistle for the falls, wood blocks for the bumps.']];
+  const NAME = Object.fromEntries(WAYS.map((w) => [w[0], (w[1] === 'Now' ? '' : w[1] + ' · ') + w[2]]));
+  let mode = 'alone', level = 'up', cur = null, token = 0;
+
+  /* ---- the sound: the film's output chain, its kit, its hall; and the cries */
+  const S = { ac: null, master: null, cv: null, an: null, K: null, C: null, bus: null, wet: null, cryDst: null, bufs: {}, ready: null, beds: null, bedBus: null };
+  const b64 = (s) => { const bin = atob(s), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return u.buffer; };
+  const decodeAll = (ctx, into, ids) => Promise.all((ids || Object.keys(B.vox)).map((id) => new Promise((res) => { try { const p = ctx.decodeAudioData(b64(B.vox[id]), (b) => { into[id] = b; res(); }, () => res()); if (p && p.catch) p.catch(() => res()); } catch (e) { res(); } })));
+  function wake() {
+    if (!S.ac) {
+      const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return Promise.reject(new Error('This browser has no Web Audio, so nothing here can play.'));
+      S.ac = new AC(); S.master = chain(S.ac); S.cv = hall(S.ac); S.cv.connect(S.master); S.an = S.ac.createAnalyser(); S.an.fftSize = 1024; S.master.connect(S.an);
+      S.K = kit(S.ac, () => S.bus); S.C = cryKit(S.ac, () => S.cryDst); S.ready = decodeAll(S.ac, S.bufs);
+    }
+    if (S.ac.state !== 'running') { try { const p = S.ac.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) { /* it will stay silent */ } }
+    return S.ready;
+  }
+  function hush() {
+    if (!S.ac) return; const t = S.ac.currentTime, b = S.bus, w = S.wet;
+    if (b) { try { b.gain.setValueAtTime(b.gain.value, t); b.gain.linearRampToValueAtTime(0, t + 0.04); w.gain.setValueAtTime(w.gain.value, t); w.gain.linearRampToValueAtTime(0, t + 0.04); } catch (e) { /* already gone */ } setTimeout(() => { try { b.disconnect(); w.disconnect(); } catch (e) { /* already gone */ } }, 160); }
+    S.bus = null; S.wet = null;
+    if (S.beds) for (const k in S.beds) { const g = S.beds[k].g.gain; g.cancelScheduledValues(t); g.setTargetAtTime(0, t, 0.05); }
+  }
+  // lay events on a context. g: { ac, K, C, bus, wet, bufs, cry(node) }. Events: ['c', t, name, ...args] an effect · ['l', t, id, rate, gain, fx] a recorded line · ['y', t, phrase, args, gain, fx] a cry in style `way`
+  function lay(g, ev, t0, way) {
+    for (const e of ev) {
+      const at = t0 + e[1];
+      if (e[0] === 'c') g.K[e[2]](at, ...e.slice(3));
+      else if (e[0] === 'l') { const buf = g.bufs[e[2]]; if (!buf) continue; const s = g.ac.createBufferSource(), v = g.ac.createGain(); s.buffer = buf; s.playbackRate.value = e[3] || 1; v.gain.value = e[4] == null ? 1 : e[4]; s.connect(v); v.connect(g.bus); if (e[5] === 'spirit') v.connect(g.wet); s.start(at); }
+      else if (e[0] === 'y') { let dst = g.bus; if (e[4] != null || e[5]) { dst = g.ac.createGain(); dst.gain.value = e[4] == null ? 1 : e[4]; dst.connect(g.bus); if (e[5] === 'spirit') dst.connect(g.wet); } g.cry(dst); g.C[way][e[2]](at, ...(e[3] || [])); }
+    }
+  }
+  // what one button plays: { ev, dur, way }
+  function build(o) {
+    const up = o.item && level === 'up' ? o.item.up : 1;
+    if (o.kind === 'kit') return { ev: o.item.ev, dur: o.item.dur, gain: up };
+    if (o.kind === 'bed') return { bed: o.item.bed, dur: o.item.dur, ev: [], gain: up };
+    const m = o.m, sc = mode === 'scene', src = sc ? m.scene : m.alone, own = o.way === 'rec' ? src.rec : src.cry;
+    return { ev: (sc ? m.scene.rest : []).concat(own), dur: sc ? m.scene.dur : (o.way === 'rec' ? src.recDur : src.cryDur[o.way]), way: o.way };
+  }
+  function startBed(name, t0, dur, k) {
+    if (!S.beds) { S.bedBus = S.ac.createGain(); S.bedBus.connect(S.master); S.beds = (new Function('ac', 'master', 'noiseBuf', B.bedCode + '\nreturn { wind, air, drone, sub };'))(S.ac, S.bedBus, noiseBuf); }
+    const g = S.beds[name].g.gain; g.cancelScheduledValues(t0); g.setTargetAtTime(B.bedGain[name] * k, t0, 0.12); g.setTargetAtTime(0, t0 + dur - 0.6, 0.15);
+  }
+  function stop() { token++; hush(); if (cur) { cur.btn.classList.remove('on'); cur.btn.style.removeProperty('--p'); cur.btn.setAttribute('aria-pressed', 'false'); } cur = null; $('#stop').disabled = true; $('#what').textContent = 'Nothing playing'; }
+  function play(btn) {
+    if (cur && cur.btn === btn) { stop(); return; }
+    stop(); const my = ++token; btn.classList.add('wait');
+    wake().then(() => {
+      btn.classList.remove('wait'); if (my !== token) return;
+      const o = btn._o, p = build(o), ac = S.ac, t0 = ac.currentTime + 0.07;
+      S.bus = ac.createGain(); S.bus.gain.value = p.gain || 1; S.bus.connect(S.master); S.wet = ac.createGain(); S.wet.gain.value = 0.5; S.wet.connect(S.cv);
+      if (p.bed) startBed(p.bed, t0, p.dur, p.gain || 1); else lay({ ac, K: S.K, C: S.C, bus: S.bus, wet: S.wet, bufs: S.bufs, cry: (n) => { S.cryDst = n; } }, p.ev, t0, p.way);
+      cur = { btn, t0, dur: p.dur }; btn.classList.add('on'); btn.setAttribute('aria-pressed', 'true'); $('#stop').disabled = false; $('#what').innerHTML = 'Playing: <strong>' + o.say() + '</strong>'; requestAnimationFrame(frame);
+    }).catch((e) => { btn.classList.remove('wait'); const box = $('#err'); box.textContent = (e && e.message) || 'The sound could not start.'; box.style.display = 'block'; });
+  }
+  // the progress of the button that is sounding, and the trace of what is coming out
+  const cv = $('#scope'), g2 = cv.getContext('2d'), wave = new Uint8Array(1024);
+  function trace(live) {
+    const w = cv.width, h = cv.height; g2.clearRect(0, 0, w, h); g2.lineWidth = 2; g2.strokeStyle = live ? '#ffc98a' : '#4a3a30'; g2.beginPath();
+    if (live && S.an) { S.an.getByteTimeDomainData(wave); for (let i = 0; i < w; i += 2) { const v = (wave[Math.floor(i / w * wave.length)] - 128) / 128, y = h / 2 - v * h * 1.6; if (i === 0) g2.moveTo(i, y); else g2.lineTo(i, y); } } else { g2.moveTo(0, h / 2); g2.lineTo(w, h / 2); }
+    g2.stroke();
+  }
+  function frame() {
+    if (!cur) { trace(false); return; }
+    const u = (S.ac.currentTime - cur.t0) / cur.dur; cur.btn.style.setProperty('--p', Math.max(0, Math.min(1, u)).toFixed(3)); trace(true);
+    if (u >= 1) { stop(); trace(false); return; } requestAnimationFrame(frame);
+  }
+
+  /* ---- the page */
+  const mmss = (t) => Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0');
+  const button = (label, sub, cls, o) => { const b = el('button', 'pb ' + (cls || ''), ICON + '<span class="tx">' + label + (sub ? '<small>' + sub + '</small>' : '') + '</span><i class="bar"></i>'); b.type = 'button'; b.setAttribute('aria-pressed', 'false'); b._o = o; b.addEventListener('click', () => play(b)); return b; };
+  for (const [id, tag, name, note] of WAYS) $('#ways').appendChild(el('li', 'k-' + id, '<strong>' + (tag === 'Now' ? 'Now · ' : tag + ' · ') + name + '</strong>' + note));
+  for (const m of B.moments) {
+    const row = el('div', 'moment'); row.appendChild(el('div', 'hd', '<time>' + mmss(m.t0) + ' in the film</time><strong>' + m.title + '</strong><span>' + m.note + '</span>'));
+    for (const [id, tag, name] of WAYS) row.appendChild(button((tag === 'Now' ? '' : tag + ' · ') + name, '', 'k-' + id, { kind: 'cry', m, way: id, say: () => m.title + ' — ' + NAME[id] + (mode === 'scene' ? ' (whole moment)' : '') }));
+    $('#moments').appendChild(row);
+  }
+  const NOTE = { alone: 'Only the cry, with nothing around it.', scene: 'The cry where it sits in the film, with that scene’s other effects and lines. The wind is left out.' };
+  const setMode = (m) => { stop(); mode = m; document.querySelectorAll('.seg button[data-mode]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.mode === m))); $('#modeNote').textContent = NOTE[m]; };
+  document.querySelectorAll('.seg button[data-mode]').forEach((b) => b.addEventListener('click', () => setMode(b.dataset.mode))); setMode('alone');
+  const LNOTE = { up: 'Each sound is raised until it can be heard by itself. The loud ones are left as they are.', film: 'At the level the film plays them. Several sit far under the voices, and by themselves you may hear almost nothing.' };
+  const setLevel = (l) => { stop(); level = l; document.querySelectorAll('.seg button[data-level]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.level === l))); $('#levelNote').textContent = LNOTE[l]; };
+  document.querySelectorAll('.seg button[data-level]').forEach((b) => b.addEventListener('click', () => setLevel(b.dataset.level))); setLevel('up');
+  $('#kitIntro').innerHTML = 'Every effect in the film is already built this way: <strong>' + B.kinds + ' kinds of sound, played ' + B.calls + ' times</strong> in the ' + mmss(B.filmDur) + ' made so far. Only the voices are recordings. Each button plays the effect the way the film calls it.';
+  for (const gr of B.kit) {
+    const box = el('div', 'group'); box.appendChild(el('h3', '', gr.title)); const chips = el('div', 'chips');
+    for (const it of gr.items) chips.appendChild(button(it.label, it.sub, '', { kind: it.bed ? 'bed' : 'kit', item: it, say: () => it.label }));
+    box.appendChild(chips); $('#kit').appendChild(box);
+  }
+  $('#foot').textContent = 'The trace at the top shows what is being sent to your speakers. If it moves and you hear nothing, check the volume.';
+  $('#stop').addEventListener('click', stop); trace(false);
+
+  /* ---- for checking without ears: the same events laid on an off-line context, returned as samples */
+  window.BOARDAPI = {
+    buttons: () => [...document.querySelectorAll('.pb')].map((b, i) => ({ i, say: b._o.say(), kind: b._o.kind, way: b._o.way || '', dur: build(b._o).dur, bed: !!(b._o.item && b._o.item.bed), up: (b._o.item && b._o.item.up) || 1, lk: b._o.item ? b._o.item.lk : null })),
+    setMode, setLevel, peak: () => { if (!S.an) return 0; S.an.getByteTimeDomainData(wave); let m = 0; for (let i = 0; i < wave.length; i++) m = Math.max(m, Math.abs(wave[i] - 128)); return m / 128; }, state: () => (S.ac ? S.ac.state : 'none'),
+    async offline(i, sr) {
+      const o = document.querySelectorAll('.pb')[i]._o, p = build(o), ctx = new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(1, Math.ceil(sr * (p.dur + 0.3)), sr), master = chain(ctx), hallN = hall(ctx), bufs = {}; hallN.connect(master); await decodeAll(ctx, bufs, [...new Set(p.ev.filter((e) => e[0] === 'l').map((e) => e[2]))]);
+      const bus = ctx.createGain(), wet = ctx.createGain(); bus.gain.value = p.gain || 1; bus.connect(master); wet.gain.value = 0.5; wet.connect(hallN); let dst = bus; const K = kit(ctx, () => bus), C = cryKit(ctx, () => dst);
+      if (p.bed) { const beds = (new Function('ac', 'master', 'noiseBuf', B.bedCode + '\nreturn { wind, air, drone, sub };'))(ctx, bus, noiseBuf), g = beds[p.bed].g.gain; g.setTargetAtTime(B.bedGain[p.bed], 0.05, 0.12); g.setTargetAtTime(0, 0.05 + p.dur - 0.6, 0.15); }   /* the bed's lift is the bus gain here */
+      else lay({ ac: ctx, K, C, bus, wet, bufs, cry: (n) => { dst = n; } }, p.ev, 0.05, p.way);
+      const r = await ctx.startRendering(), d = r.getChannelData(0), i16 = new Int16Array(d.length); let over = 0; for (let k = 0; k < d.length; k++) { if (Math.abs(d[k]) > 1) over++; i16[k] = Math.max(-1, Math.min(1, d[k])) * 32767; }
+      let s = ''; const u = new Uint8Array(i16.buffer); for (let k = 0; k < u.length; k += 32768) s += String.fromCharCode.apply(null, u.subarray(k, k + 32768)); return [btoa(s), over];
+    },
+  };
+})();
+</script>
+</body>
+</html>

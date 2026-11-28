@@ -1,0 +1,45 @@
+{
+ "note": "The level of each speaker (gain) and what counts as a wide-open mouth (ref), as build.py worked them out from the 206 recordings of the opening and chapters 1 to 6 (request 21). Frozen in request 22: a speaker listed here keeps these, so that recording more lines does not move the sound or the mouths of the film that is already made. Delete a speaker's entry to have build.py measure that voice afresh from everything on file.",
+ "speakers": {
+  "ONYX": {
+   "gain": 0.7102652210012954,
+   "ref": 0.15790551761377272,
+   "lines": 37
+  },
+  "PIP": {
+   "gain": 0.7049294773082305,
+   "ref": 0.15650076371127558,
+   "lines": 30
+  },
+  "MANNY": {
+   "gain": 0.6756016813650989,
+   "ref": 0.17532025161739495,
+   "lines": 89
+  },
+  "NANA BO": {
+   "gain": 0.7176611027138551,
+   "ref": 0.15822058001780845,
+   "lines": 18
+  },
+  "BRAK": {
+   "gain": 0.6732855078591012,
+   "ref": 0.16745923199421775,
+   "lines": 13
+  },
+  "TROOP": {
+   "gain": 0.5422580791875257,
+   "ref": 0.15106285768367145,
+   "lines": 4
+  },
+  "GRIMHORN": {
+   "gain": 0.7766218909581625,
+   "ref": 0.1675108218591823,
+   "lines": 13
+  },
+  "NANA BO (REMEMBERED)": {
+   "gain": 0.7851758606475203,
+   "ref": 0.14734830963225856,
+   "lines": 1
+  }
+ }
+}

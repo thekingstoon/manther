@@ -1,0 +1,12 @@
+{
+  "note": "Voices chosen by the user on 2026-11-14 (en-GB auditions, two candidates each). voice_id values are the ids to pass to generate_speech.",
+  "language": "en-GB",
+  "cast": {
+    "ONYX":     { "voice_id": "voice-00", "audition": "feminine / narration / index 0" },
+    "MANNY":    { "voice_id": "voice-01", "audition": "masculine / characters / index 0" },
+    "PIP":      { "voice_id": "voice-02", "audition": "feminine / characters / index 0" },
+    "NANA BO":  { "voice_id": "voice-03", "audition": "feminine / conversational / index 0" },
+    "BRAK":     { "voice_id": "voice-04", "audition": "masculine / entertainment / index 0" },
+    "GRIMHORN": { "voice_id": "voice-05", "audition": "masculine / narration / index 0" }
+  }
+}

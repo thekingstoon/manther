@@ -1,0 +1,134 @@
+{
+ "x.whoa": {
+  "take": "c1-manny",
+  "t0": 0.27,
+  "t1": 0.85,
+  "who": "MANNY"
+ },
+ "x.no": {
+  "take": "c1-manny",
+  "t0": 1.07,
+  "t1": 1.99,
+  "who": "MANNY"
+ },
+ "x.ow1": {
+  "take": "c1-manny",
+  "t0": 3.71,
+  "t1": 4.09,
+  "who": "MANNY"
+ },
+ "x.ow2": {
+  "take": "c1-manny",
+  "t0": 4.66,
+  "t1": 5.03,
+  "who": "MANNY"
+ },
+ "x.ow3": {
+  "take": "c1-manny",
+  "t0": 5.3,
+  "t1": 5.67,
+  "who": "MANNY"
+ },
+ "x.ow4": {
+  "take": "c1-manny",
+  "t0": 5.92,
+  "t1": 6.25,
+  "who": "MANNY"
+ },
+ "x.aah1": {
+  "take": "c2-manny-a",
+  "t0": 0.23,
+  "t1": 1.6,
+  "who": "MANNY"
+ },
+ "x.aah2": {
+  "take": "c2-manny-a",
+  "t0": 2.06,
+  "t1": 2.97,
+  "who": "MANNY"
+ },
+ "x.whoa2": {
+  "take": "c2-manny-a",
+  "t0": 3.29,
+  "t1": 4.02,
+  "who": "MANNY"
+ },
+ "x.oof": {
+  "take": "c2-manny-a",
+  "t0": 4.64,
+  "t1": 5.49,
+  "who": "MANNY"
+ },
+ "x.snz1": {
+  "take": "c3-manny-a",
+  "t0": 0.24,
+  "t1": 2.52,
+  "who": "MANNY"
+ },
+ "x.snz2": {
+  "take": "c3-manny-a",
+  "t0": 1.09,
+  "t1": 2.52,
+  "who": "MANNY"
+ },
+ "x.haha": {
+  "take": "c3-manny-a",
+  "t0": 5.12,
+  "t1": 7.3,
+  "who": "MANNY"
+ },
+ "x.hee": {
+  "take": "c3-manny-a",
+  "t0": 7.77,
+  "t1": 9.75,
+  "who": "MANNY"
+ },
+ "x.pan1": {
+  "take": "c3-nana",
+  "t0": 0.09,
+  "t1": 0.66,
+  "who": "TROOP"
+ },
+ "x.pan2": {
+  "take": "c3-pip",
+  "t0": 25.27,
+  "t1": 25.95,
+  "who": "TROOP"
+ },
+ "x.pan3": {
+  "take": "c3-manny-a",
+  "t0": 40.05,
+  "t1": 40.86,
+  "who": "TROOP"
+ },
+ "x.aah3": {
+  "take": "c4-manny",
+  "t0": 0.23,
+  "t1": 2.14,
+  "who": "MANNY"
+ },
+ "x.waah": {
+  "take": "c4-manny",
+  "t0": 2.59,
+  "t1": 3.79,
+  "who": "MANNY"
+ },
+ "x.woo": {
+  "take": "c4-manny",
+  "t0": 3.97,
+  "t1": 5.2,
+  "who": "MANNY"
+ },
+ "x.yah": {
+  "take": "c4-manny",
+  "t0": 5.58,
+  "t1": 6.28,
+  "who": "MANNY"
+ },
+ "x.oof2": {
+  "take": "c4-manny",
+  "t0": 7.01,
+  "t1": 7.4,
+  "who": "MANNY"
+ }
+}
