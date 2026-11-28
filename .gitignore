@@ -5,3 +5,5 @@ __pycache__/
 *.mp4
 .DS_Store
 .venv/
+
+!assets/*.mp4
