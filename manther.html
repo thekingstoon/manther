@@ -11435,7 +11435,9 @@ function buildChapter7b(ctx) {
       info() { const r = renderer.info; return { calls: r.render.calls, tris: r.render.triangles, programs: r.programs.length }; },
     };
     setSpeed(1); sync(); setCC(true);
-    try { const was = parseFloat(localStorage.getItem(KEY)); if (was > 3 && was < DUR - 3) { t = was; $('tip').textContent = 'carries on from ' + fmtT(was) + ' · press R to start again'; } } catch (e) { /* no storage here */ }
+    const urlT = parseFloat(new URLSearchParams(location.search).get('t'));
+    if (urlT >= 0 && urlT < DUR) { seekTo(urlT); }
+    else { try { const was = parseFloat(localStorage.getItem(KEY)); if (was > 3 && was < DUR - 3) { t = was; $('tip').textContent = 'carries on from ' + fmtT(was) + ' · press R to start again'; } } catch (e) { /* no storage here */ } }
     const go = () => {
       if (window.PM.ready) return; window.PM.ready = true; mark('compiled');
       requestAnimationFrame((now) => { last = now; frame(now); mark('firstFrame'); canvas.classList.add('on'); body.classList.add('on'); });
